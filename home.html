@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home | My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            background-color: #0f172a;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* Home Section */
+        .home {
+            height: 90vh;
+            background: linear-gradient(to right, #020617, #1e293b);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .home h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .home p {
+            font-size: 18px;
+            margin-bottom: 25px;
+            max-width: 600px;
+        }
+
+        .home button {
+            padding: 12px 30px;
+            font-size: 16px;
+            background-color: #38bdf8;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .home button:hover {
+            background-color: #0ea5e9;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 60px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            background-color: #f8fafc;
+        }
+
+        .feature-card {
+            background-color: white;
+            padding: 25px;
+            width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .feature-card h3 {
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #020617;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">MySite</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="home">
+    <h1>Build Modern Websites</h1>
+    <p>We design and develop clean, responsive, and professional websites.</p>
+    <button>Get Started</button>
+</section>
+
+<!-- Features -->
+<section class="features">
+    <div class="feature-card">
+        <h3>Fast Performance</h3>
+        <p>Optimized code for speed and smooth experience.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Clean Design</h3>
+        <p>Professional UI with modern design standards.</p>
+    </div>
+
+    <div class="feature-card">
+        <h3>Responsive</h3>
+        <p>Looks great on mobile, tablet, and desktop.</p>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 MySite. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

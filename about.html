@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About | My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            background-color: #0f172a;
+        }
+
+        .logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 25px;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* About Section */
+        .about {
+            min-height: 85vh;
+            background-color: #f8fafc;
+            padding: 80px 60px;
+            text-align: center;
+        }
+
+        .about h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #0f172a;
+        }
+
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+            line-height: 1.7;
+            color: #334155;
+        }
+
+        /* Info Cards */
+        .info {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 30px;
+            width: 280px;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #0f172a;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: #475569;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #020617;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<header>
+    <div class="logo">MySite</div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<!-- About Section -->
+<section class="about">
+    <h1>About Us</h1>
+    <p>
+        We are a team of passionate developers focused on creating clean,
+        modern, and user-friendly web applications. Our goal is to deliver
+        high-quality solutions that help businesses grow digitally.
+    </p>
+
+    <div class="info">
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>To build reliable and scalable web solutions with great user experience.</p>
+        </div>
+
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>To become a trusted technology partner for modern businesses.</p>
+        </div>
+
+        <div class="card">
+            <h3>Our Values</h3>
+            <p>Quality, simplicity, innovation, and continuous learning.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2025 MySite. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
